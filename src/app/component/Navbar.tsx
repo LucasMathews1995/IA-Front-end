@@ -4,7 +4,7 @@ export default function Navbar() {
 
 
   return (
-  <div className="flex row-auto   gap-16 items-center justify-start pl-16 h-12 py-2 text-amber-50  " >
+  <div className="flex row-auto   gap-16 items-center justify-start pl-16 h-12 py-2 text-amber-50 bg-black/20 " >
     <div className=" flex items-center justify-center w-100  gap-6 px-4 font-bold">
   <ul className="flex gap-4 items-center h-10">
   <li className=" flex hover:text-blue-100  w-fit justify-center h-full items-center rounded-2xl   hover:bg-black/70   text-white px-2 "><Link href="/">Services</Link></li>
@@ -13,7 +13,7 @@ export default function Navbar() {
   <li className="flex hover:text-blue-100   w-fit justify-center h-full items-center rounded-2xl   hover:bg-black/70   text-white px-2 "><Link href="/">Fazeres</Link></li></ul>
  
     </div>
-       <h1 className="flex text-white whitespace-nowrap h-full justify-center items-center w-full  font-black">Companhia LM EVAN</h1>
+       <h1 className="flex text-white whitespace-nowrap h-full justify-center items-center w-full  font-black">COMPANHIA LM EVAN</h1>
      <div className=" flex items-center justify-center w-100  gap-6 ml-auto  px-4 font-bold ">
   <ul className="flex gap-4 items-center h-10">
   <li className=" flex hover:text-blue-100  w-fit justify-center h-full items-center rounded-2xl   hover:bg-black/70   text-white px-2"><Link href="/">Services</Link></li>
